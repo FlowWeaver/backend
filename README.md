@@ -421,4 +421,4 @@ docker-compose up -d
 
 ## 13. 시연 영상
 
-[![시연 영상](https://img.youtube.com/vi/1vApNttVxVg/maxresdefault.jpg)](https://www.youtube.com/watch?v=1vApNttVxVg)
+[![시연 영상](https://img.youtube.com/vi/1vApNttVxVg/maxresdefault.jpg)](https://www.youtube.com/watch?v=zP-7qHZR7kI)
