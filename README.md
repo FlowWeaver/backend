@@ -92,8 +92,7 @@
 * **Spring Boot (Orchestrator)**: `Workflow → Job → Task` 구조를 기반으로 전체 비즈니스 흐름을 제어합니다. 스케줄링(`Quartz`), 상태 관리, 데이터 영속성, 인증/인가 등 핵심 로직 담당.
 * **FastAPI (Worker)**: 키워드 추출, 상품 검색, 웹 크롤링, AI 연동(RAG), OCR 등 Python 생태계 특화 작업을 담당.
 
-![System Architecture](assets/시스템_아키텍처_1.png)
-![System Architecture](assets/시스템_아키텍처_2.png)
+![System Architecture](assets/시스템_아키텍처.png)
 
 ---
 
